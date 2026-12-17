@@ -24,6 +24,15 @@ Creators with a following (web3 creators, traders, founders, artists) whose DMs 
 ## The problem
 The DMs that matter get buried under spam. Paid inboxes exist, but the sender pays up front whether or not anyone answers, and the platform holds the money in between. So senders don't trust them, and creators don't use them.
 
+## Early user validation (X poll, 17 Dec 2026)
+- Public poll: https://x.com/RM_Shinigami/status/2133409963083206984 asking creators if they'd use paid DMs where they only get paid if they reply.
+- At about 21:00 WAT on 17 Dec, with hours left to run: 6 votes, 100% yes, 103 views, 3 replies, all positive.
+- Follow-up question: "would you put a holla link in your bio and what price would you set?"
+  - @Tonyyofficial24 (web3 and tech UGC creator): would, at about $5, if it filters unnecessary DMs.
+  - @StunnerJr: $50.
+- Learnings: filtering is the main draw; creator prices vary 10x, so creators must set their own price (already supported); both asked for early access, which is the first onboarding list.
+- Small sample: treated as an early signal, to be followed by onboarding these creators and interviewing 10 to 20 more.
+
 ## Market and product-market fit
 - Every creator with a following has the same inbox problem: the messages that pay (brand deals, collabs, founders with a real question) arrive mixed with hundreds that don't, and there's no cheap signal to tell them apart.
 - Paid-inbox products already exist (paid DMs, paid Q&A, "book a call" links), which shows senders will pay to be heard. Their weak point is trust: the sender pays up front whether or not they get an answer, and the platform holds the money.
