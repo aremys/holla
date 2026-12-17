@@ -11,7 +11,7 @@ Pay to slide into a creator's DMs. They collect only by replying; if they don't,
 ## Links
 - Repository: https://github.com/aremys/holla
 - Always-on demo: https://claude.ai/artifact/WpB6xx4bkmd37P8MZoUzwG
-- Video walkthrough (real testnet recording): _add X link_
+- Video walkthrough (real testnet recording): https://x.com/RM_Shinigami/status/2133386182935404755
 - Live testnet build (only while my PC is on): _add trycloudflare link from share-online.bat_
 - Testnet proof: `evidence/testnet-runs.md` in the repo
 

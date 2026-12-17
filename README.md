@@ -7,7 +7,7 @@ Built for the Nervos Community Catalyst **"Show Me the Use Case: Fiber Network P
 | | |
 |---|---|
 | Always-on demo | https://claude.ai/artifact/WpB6xx4bkmd37P8MZoUzwG (both nodes simulated in the browser, so judges can click through every step at any time) |
-| Video walkthrough | _add link_ |
+| Video walkthrough | https://x.com/RM_Shinigami/status/2133386182935404755 (real screen recording of the testnet run) |
 | Testnet proof | [evidence/testnet-runs.md](evidence/testnet-runs.md): three real DMs, two paid on reply, one returned on timeout |
 
 ## The problem
