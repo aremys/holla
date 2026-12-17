@@ -1,0 +1,22 @@
+{
+  "name": "holla",
+  "version": "1.0.0",
+  "description": "Holla: pay to reach a creator's DMs. The creator collects only by replying; otherwise the payment returns automatically. Built on Nervos Fiber hold invoices.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup:nodes": "node setup/1-prepare-nodes.js",
+    "setup:fund": "node setup/2-fund-nodes.js",
+    "setup:channel": "node setup/3-open-channel.js",
+    "dev:mock": "node dev/mock-fnn.js",
+    "proof": "node tools/export-proof.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "license": "MIT"
+}
