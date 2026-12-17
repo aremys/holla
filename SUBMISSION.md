@@ -1,6 +1,6 @@
 # Holla: submission text
 
-Copy these into the CKBoost submission form. Fill in the three links marked _add_ first.
+Copy these into the CKBoost quests. The fields follow the official list: summary, target audience and go-to-market, team, hosted interface, video, technical breakdown, roadmap, AI allowance.
 
 ## Project name
 Holla
@@ -9,17 +9,35 @@ Holla
 Pay to slide into a creator's DMs. They collect only by replying; if they don't, your payment comes back on its own.
 
 ## Links
-- Repository: _add GitHub link_
+- Repository: https://github.com/aremys/holla
 - Always-on demo: https://claude.ai/artifact/WpB6xx4bkmd37P8MZoUzwG
-- Video walkthrough: _add YouTube or X link_
+- Video walkthrough (real testnet recording): _add X link_
 - Live testnet build (only while my PC is on): _add trycloudflare link from share-online.bat_
 - Testnet proof: `evidence/testnet-runs.md` in the repo
+
+## Team
+Team name: Holla. Members: Heem (solo).
 
 ## Who it's for
 Creators with a following (web3 creators, traders, founders, artists) whose DMs are flooded, and the brands, founders and fans who have one real question and need it to be seen.
 
 ## The problem
 The DMs that matter get buried under spam. Paid inboxes exist, but the sender pays up front whether or not anyone answers, and the platform holds the money in between. So senders don't trust them, and creators don't use them.
+
+## Market and product-market fit
+- Every creator with a following has the same inbox problem: the messages that pay (brand deals, collabs, founders with a real question) arrive mixed with hundreds that don't, and there's no cheap signal to tell them apart.
+- Paid-inbox products already exist (paid DMs, paid Q&A, "book a call" links), which shows senders will pay to be heard. Their weak point is trust: the sender pays up front whether or not they get an answer, and the platform holds the money.
+- Holla fixes exactly that: the sender only pays if they get a reply, and nobody holds the money in between. That makes the "should I pay?" decision easy for the sender, and it makes creators look fair for putting a price on their time.
+- First market: web3 creators, traders and founders on X. They already hold crypto, already get spammed, and already put links in their bios.
+
+## User acquisition
+1. Creators first: each creator who adds a Holla link to their bio brings their whole audience to the product. Start with 20 to 50 web3 creators I can reach directly, then crypto Telegram and X spaces hosts.
+2. Every reply is a public proof point: creators can screenshot "replied and collected" as social proof, which brings in more senders.
+3. Brands and agencies doing creator campaigns are natural repeat senders, because one Holla DM costs less than chasing a manager.
+4. Later: a "DM me on Holla" button for creator link-in-bio pages.
+
+## Business model
+A small fee on collected payments only (for example 5%). Silence and refunds cost the sender nothing, so the fee only exists when value was delivered.
 
 ## How it works
 1. The sender writes a DM and attaches an amount (the creator sets the minimum).
@@ -43,16 +61,23 @@ This only makes sense on a payment channel. A 20 CKB message isn't worth an on-c
 - One-click Windows setup scripts (prepare nodes, fund from the faucet, open the channel, start, share a public link).
 - An always-on browser demo with simulated nodes, so judges can try both endings at any time.
 
+## What's real and what's simulated
+- Real: two Fiber nodes (fnn v0.10.x) on CKB testnet, a real 1,000 CKB channel, real hold invoices, settle and cancel. The walkthrough video is a screen recording of that real setup.
+- Simulated: the always-on hosted demo simulates both nodes in the browser, so judges can try every step at any time without my PC being on. The real build needs the nodes running (no shared public LSP is provided), so the live testnet link only works while my PC is on.
+
 ## What's simplified
 - The "demo wallet" is a second Fiber node next to the creator's. The invoice is a standard Fiber invoice that any Fiber wallet with a route can pay.
 - One creator per deployment.
 - The reply window is shortened to minutes in demo mode (24 hours by default).
 
-## What's next
-Multi-creator links, stablecoin pricing over Fiber, browser wallet payments with fiber-js, and a reply proof signed by the creator so the preimage release no longer depends on Holla.
+## Roadmap and go-to-market
+1. **Now (hackathon):** one creator per deployment, demo fan wallet, CKB on testnet.
+2. **Next 1 to 2 months:** multi-creator: anyone can sign up, connect their own Fiber node or a hosted one, and get a holla link. Fans pay from a browser wallet (fiber-js) instead of a second node.
+3. **Then:** stablecoin pricing over Fiber (UDT channels) so prices read in dollars; reply proof signed by the creator's key so releasing the payment no longer depends on Holla's server.
+4. **Go-to-market:** launch on mainnet with a first batch of web3 creators on X, then open to all creators with the 5% fee on collected payments only.
 
-## Team
-Solo: Heem (@heem). AI tools were used for development and documentation.
+## AI allowance claim
+AI tools were used for development, documentation and the video edit, as allowed by the hackathon rules.
 
 ---
 
